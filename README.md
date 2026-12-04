@@ -21,6 +21,8 @@ désigner un autre port entre 1 et 65535. En local, ouvrir
   dupliqués, non numériques ou les résultats non finis sont refusés.
 - Les six tests utilisent un vrai serveur HTTP sur un port local éphémère.
 
-La préparation est vérifiée localement par les tests HTTP. Aucun lancement Cloud
-ni observation du bouton dans un navigateur Cloud n'est encore établi.
+Le 4 décembre 2026 (CC-CLOUD-20261204-A), Codex Cloud a réussi les six
+tests HTTP. Sur le port 3000, les trois routes ont répondu HTTP 200 et
+l’addition de 2 et 3 a donné 5. Dans Chrome Cloud, le bouton
+« Vérifier la connexion » a affiché le statut `ok`.
 Le serveur sert uniquement de démonstration : aucun compte ni stockage persistant.
