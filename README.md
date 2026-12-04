@@ -21,8 +21,11 @@ désigner un autre port entre 1 et 65535. En local, ouvrir
   dupliqués, non numériques ou les résultats non finis sont refusés.
 - Les six tests utilisent un vrai serveur HTTP sur un port local éphémère.
 
-Le 4 décembre 2026 (CC-CLOUD-20261204-A), Codex Cloud a réussi les six
-tests HTTP. Sur le port 3000, les trois routes ont répondu HTTP 200 et
-l’addition de 2 et 3 a donné 5. Dans Chrome Cloud, le bouton
-« Vérifier la connexion » a affiché le statut `ok`.
+Le 4 décembre 2026, les validations Cloud A et B ont réussi les six tests HTTP.
+Sur l’instance publiée Tests-O1 (B), un clic sur « Vérifier la connexion »
+dans Chrome Cloud a affiché le statut `ok`. Une autorisation temporaire sur
+le répertoire du dépôt a permis d’écrire, de relire et de renommer un témoin,
+puis de le retrouver au tour suivant. La lecture et le push GitHub ont été
+testés. L’export direct du JPEG reste bloqué par les permissions CUA et
+l’aperçu privé n’a pas été validé depuis la session propriétaire.
 Le serveur sert uniquement de démonstration : aucun compte ni stockage persistant.
